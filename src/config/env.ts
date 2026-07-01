@@ -1,0 +1,20 @@
+export const env = {
+  appEnv: process.env.APP_ENV ?? process.env.NODE_ENV ?? "development",
+  nodeEnv: process.env.NODE_ENV ?? "development",
+  port: Number.parseInt(process.env.PORT ?? "3000", 10),
+  apiKey: process.env.API_KEY ?? "dev-api-key",
+  dbProvider: process.env.DB_PROVIDER ?? "firebase",
+  firebaseSdkMode: process.env.FIREBASE_SDK_MODE ?? "admin",
+  firebaseProjectId: process.env.FIREBASE_PROJECT_ID,
+  firebaseClientEmail: process.env.FIREBASE_CLIENT_EMAIL,
+  firebasePrivateKey: process.env.FIREBASE_PRIVATE_KEY,
+  firebaseServiceAccountJson: process.env.FIREBASE_SERVICE_ACCOUNT_JSON,
+  firebaseWebApiKey: process.env.FIREBASE_WEB_API_KEY,
+  firebaseWebAuthDomain: process.env.FIREBASE_WEB_AUTH_DOMAIN,
+  firebaseWebDatabaseURL: process.env.FIREBASE_WEB_DATABASE_URL,
+  firebaseWebProjectId: process.env.FIREBASE_WEB_PROJECT_ID,
+  firebaseWebStorageBucket: process.env.FIREBASE_WEB_STORAGE_BUCKET,
+  firebaseWebMessagingSenderId: process.env.FIREBASE_WEB_MESSAGING_SENDER_ID,
+  firebaseWebAppId: process.env.FIREBASE_WEB_APP_ID,
+  googleApplicationCredentials: process.env.GOOGLE_APPLICATION_CREDENTIALS
+};
